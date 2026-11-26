@@ -1,1 +1,1 @@
-pip install Django==2.2.14
+Django==2.2.14
